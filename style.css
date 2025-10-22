@@ -1,0 +1,443 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abel&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Space+Grotesk:wght@300..700&family=Syne:wght@400..800&display=swap');
+
+
+
+/*some presets of my website*/
+body {
+    margin: 0;
+    background-color: #f9f4ee;
+    height: 100vh;
+    width: 100vw;
+
+}
+
+/*title of each page*/
+h1 {
+    margin-top: 50px;
+    text-align: center;
+    color: #333;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+html {
+    scroll-behavior: smooth;
+    /*I want smooth scrolling when user clicks on my quickpath*/
+}
+
+section {
+    padding: 20px;
+    margin: 0;
+}
+
+
+/*PAGE BREAK*/
+.page-break {
+    border-top: 1px solid #333;
+    width: 80%;
+    margin: 0 auto;
+}
+
+
+/*TOP BANNER*/
+#banner-image {
+    width: 100vw;
+    height: auto;
+    display: block;
+
+}
+
+
+/*NAVIGATION BAR*/
+nav {
+    background-color: #3f3d3c;
+    margin: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-family: 'Abel';
+    box-sizing: border-box;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+nav ul {
+    margin: 0;
+    display: flex;
+    padding: 0;
+    list-style: none;
+    width: 100%;
+    justify-content: center;
+}
+
+nav ul li {
+    flex: 1;
+    justify-content: center;
+    width: calc(50% - 16px);
+}
+
+nav ul li i {
+    margin: 0 5px;
+/* create a distance between icon and text*/
+}
+
+nav a {
+    text-decoration: none;
+    color: #f9f4ee;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+nav a:hover {
+    background-color: #ffffff;
+}
+
+.activePage {
+    background-color: #e0d5b8;
+    color: #333;
+}
+
+
+/*HOME PAGE*/
+#about-me {
+    text-align: center;
+    font-size: 12px;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: light;
+    margin-top: 0px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+/*homepage quickpaths to 3 of my headings */
+.hp-headings {
+    margin-bottom: 50px;
+    /*I want to leave a bigger gap between my quickpath and the sections*/
+}
+
+.hp-headings ul {
+    list-style: none;
+    /* remove the default bullets */
+    padding: 0;
+    margin: 0;
+    display: flex;
+    /* display items in a row */
+    justify-content: center;
+    /* center items horizontally */
+}
+
+.hp-headings ul li {
+    margin: 0 8px;
+    font-family: 'Abel';
+    font-weight: 400;
+    font-size: 14px;
+    text-align: center;
+}
+
+.hp-headings ul li a {
+    text-decoration: none;
+    /* remove underline */
+    color: #333;
+    background-color: #e0d5b8;
+    padding: 8px 15px;
+    border-radius: 30px;
+    border-width: 1px;
+    border-radius: 20px;
+}
+
+
+/*SKILLSET HEADINGS*/
+.skillsets h3 {
+    font-family: 'Space Grotesk';
+    font-size: 16px;
+}
+
+.skillsets ul li {
+    list-style: none;
+    /* Removes default bullets */
+    font-family: 'Space Grotesk';
+    font-size: 14px;
+    font-weight: 300;
+}
+
+
+
+
+/*work page*/
+#work-intro {
+    text-align: center;
+    font-size: 12px;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: light;
+    margin-top: 0px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+/* quickpaths to 4 of my work examples*/
+.work-headings {
+    margin-bottom: 50px;
+    padding: 0;
+    font-family: 'Abel';
+}
+
+.work-headings ul {
+    list-style: none;
+    /*removes default bullets */
+    padding: 0;
+    margin: 0;
+    display: flex;
+    /* display items in a row */
+    flex-wrap: wrap;
+    /* allow items to go to the next row because if 4 listed in the same row it will be too long and exceed page width*/
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* add some gap between two rows */
+}
+
+.work-headings ul li {
+    font-size: 14px;
+    justify-content: center;
+}
+
+.work-headings ul li a {
+    text-decoration: none;
+    /* Remove underline */
+    color: #333;
+    /* Text color */
+    background-color: #e0d5b8;
+    font-family: 'Abel', sans-serif;
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.work-headings ul li a:hover {
+    text-decoration: none;
+    /* Underline on hover */
+    color: #333;
+    background-color: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border-width: 1px;
+    text-align: center;
+}
+
+
+#test {
+    margin-right: 20px;
+    margin-top: 25px;
+}
+
+/*work display style code including all 3*/
+.worklist {
+    font-family: 'Space Grotesk';
+}
+
+.worklist h2 {
+    display: flex;
+    align-items: center;
+    /* Vertically center items */
+    font-size: 20px;
+    margin-top: 20px;
+    position: relative;
+    /* positioning for skip button*/
+}
+
+.worklist h2 i {
+    margin: 0 5px;
+    /* space between heading text and the icon */
+}
+
+.worklist h3 {
+    font-size: 14px;
+}
+
+.worklist p {
+    font-size: 14px;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.worklist h6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.worklist h6 a {
+    text-decoration: none;
+    color: #f9f4ee;
+    background-color: #333;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 300;
+}
+
+.worklist figcaption {
+    font-size: 12px;
+    font-weight: 300;
+    text-align: center;
+}
+
+.work-display img {
+    display: block;
+    /* Make the image a block-level element */
+    width: 80%;
+    /* Adjusts to the width of its container */
+    height: auto;
+    /* Automatically adjusts height to maintain aspect ratio */
+    max-width: 100%;
+    /* Ensures the image does not exceed its container's width */
+    margin-top: 30px;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    /* These two lines will center the image */
+}
+
+/* SKIP quickpath */
+.skip {
+    font-size: 10px;
+    color: #666;
+    text-decoration: none;
+    /* remove underline */
+    margin-left: auto;
+    /*pushes the link to the rightmost end */
+    display: flex;
+    align-items: center;
+    /*center icon in the link */
+}
+
+.skip i {
+    margin-left: 2px;
+    /* space between "skip" text and icon */
+}
+
+
+/*CONTACT PAGE*/
+.contact {
+    background-color: #f9f4ee;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: light;
+}
+
+#contact-intro {
+    text-align: center;
+    font-size: 12px;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: light;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-bottom: 30px;
+}
+
+/* social medias */
+.socials {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.socials h3 {
+    text-align: center;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+}
+
+.socials h5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.socials h5 a {
+    text-decoration: none;
+    color: #f9f4ee;
+    background-color: #333;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 300;
+}
+
+/* FOOTER */
+#footer {
+    background-color: #333;
+    color: #fff;
+    margin-top: 20px;
+    padding: 60px;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* stack vertically*/
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* footer text logo */
+#name {
+    margin-top: 0px;
+    font-family: 'Syne';
+    font-size: 28px;
+}
+
+footer ul {
+    list-style: none;
+    /* remove default bullets */
+    padding: 0;
+    margin-bottom: 20px;
+    display: flex;
+    /* display list items in a row */
+    justify-content: center;
+    /* center the list horizontally */
+}
+
+footer ul li {
+    margin: 0 10px;
+    /* add space between */
+}
+
+footer ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+footer ul li a:hover {
+    text-decoration: underline;
+}
+
+footer ul li a i {
+    font-size: 30px;
+    /* bigger icon size */
+    margin: 0 14px;
+}
+
+.footer-links a {
+    font-size: 16px;
+    font-family: 'Abel';
+}
+
+.footer-content p {
+    margin-top: 20px;
+    font-size: 14px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 300;
+}
